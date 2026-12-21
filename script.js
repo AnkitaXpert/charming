@@ -12,7 +12,7 @@ const products = [
     name: "Burgundy Flower Pot",
     category: "gifts",
     price: 299,
-    image: "./images/burgundyfp.png",
+    image: "./burgundyfp.png",
     tag: "GIFT IDEA",
     description: "A little bundle of handmade joy, ready to gift."
   },
@@ -21,7 +21,7 @@ const products = [
     name: "Sunflower Keychain",
     category: "keychains",
     price: 99,
-    image: "./images/sunflowerkey.png",
+    image: "./sunflowerkey.png",
     tag: "BESTSELLER",
     description: "A cheerful handmade flower charm for your everyday bag."
   },
@@ -30,7 +30,7 @@ const products = [
     name: "Shoeblackplant Keychain",
     category: "keychains",
     price: 99,
-    image: "./images/ShoeblackplantB.png",
+    image: "./ShoeblackplantB.png",
     tag: "GIFT FAVOURITE",
     description: "A little bundle of handmade joy, ready to gift."
   },
@@ -39,7 +39,7 @@ const products = [
     name: "Sunflower Bouquet",
     category: "bouquets",
     price: 399,
-    image: "./images/sunflowerbqt.png",
+    image: "./sunflowerbqt.png",
     tag: "GIFT FAVOURITE",
     description: "A sweet handmade bouquet for someone special."
   },
@@ -48,7 +48,7 @@ const products = [
     name: "Rainbow Keychain",
     category: "keychains",
     price: 49,
-    image: "./images/rainbow.png",
+    image: "./rainbow.png",
     tag: "GIFT IDEA",
     description: "A little bundle of handmade joy, ready to gift."
   },
@@ -57,7 +57,7 @@ const products = [
     name: "Shoeblackplant Keychain",
     category: "keychains",
     price: 99,
-    image: "./images/ShoeblackplantR.png",
+    image: "./ShoeblackplantR.png",
     tag: "HANDMADE",
     description: "A tiny lily to carry a little happiness everywhere."
   },
@@ -66,7 +66,7 @@ const products = [
     name: "Purple Flower Pot",
     category: "gifts",
     price: 299,
-    image: "./images/purplefp.png",
+    image: "./purplefp.png",
     tag: "CUSTOMISABLE",
     description: "Choose your favourite colours and make it yours."
   },
@@ -75,7 +75,7 @@ const products = [
     name: "Pastel Flower Charm",
     category: "keychains",
     price: 139,
-    image: "./images/pastel-flower.jpg",
+    image: "./pastel-flower.jpg",
     tag: "",
     description: "A soft pastel accessory, thoughtfully made by hand."
   }
