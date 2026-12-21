@@ -30,7 +30,7 @@ const products = [
     name: "Shoeblackplant Keychain",
     category: "keychains",
     price: 99,
-    image: "./ShoeblackplantB.png",
+    image: "./shoeblackplantB.png",
     tag: "GIFT FAVOURITE",
     description: "A little bundle of handmade joy, ready to gift."
   },
@@ -57,7 +57,7 @@ const products = [
     name: "Shoeblackplant Keychain",
     category: "keychains",
     price: 99,
-    image: "./ShoeblackplantR.png",
+    image: "./shoeblackplantR.png",
     tag: "HANDMADE",
     description: "A tiny lily to carry a little happiness everywhere."
   },
@@ -69,15 +69,6 @@ const products = [
     image: "./purplefp.png",
     tag: "CUSTOMISABLE",
     description: "Choose your favourite colours and make it yours."
-  },
-  {
-    id: 8,
-    name: "Pastel Flower Charm",
-    category: "keychains",
-    price: 139,
-    image: "./pastel-flower.jpg",
-    tag: "",
-    description: "A soft pastel accessory, thoughtfully made by hand."
   }
 ];
 
@@ -172,6 +163,7 @@ function renderProducts(category = "all") {
           </button>
 
         </div>
+
       </div>
 
     </article>
